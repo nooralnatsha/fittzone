@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit Zone — Enter your info</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="membership.html"><span class="offer-tag">Special offer</span>Membership</a><a href="classes.html">Classes</a><a href="booking.html">My booking</a></nav>
+    <a href="index.html" class="logo" aria-label="Fit Zone home"><img src="fitZoneLogo.png" alt="" class="logo-img"><div class="logo-text"><span class="fit">Fit</span><span>Zone</span></div></a>
+  </header>
+
+  <main>
+    <h1 class="page-title">Enter your info</h1>
+
+    <form class="info-form" data-info-form novalidate>
+
+      <div class="field-row cols-3">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Enter full name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="07XXXXXXXX" autocomplete="tel" required>
+          <p class="field-error" data-phone-error hidden>Enter a valid Jordanian number, e.g. 0791234567 or +962791234567</p>
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" name="age" type="number" min="10" max="100" placeholder="Enter age" required>
+        </div>
+      </div>
+
+      <div class="field-row cols-2">
+        <div class="field">
+          <label for="plan">Membership type</label>
+          <select id="plan" name="plan" required>
+            <option value="" selected disabled>Select plan</option>
+            <option value="Basic">Basic — $20 / month</option>
+            <option value="Standard">Standard — $35 / month</option>
+            <option value="Premium">Premium — $50 / month</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="duration">Membership duration</label>
+          <select id="duration" name="duration" required>
+            <option value="" selected disabled>Select duration</option>
+            <option value="1">1 month</option>
+            <option value="3">3 months</option>
+            <option value="6">6 months</option>
+            <option value="12">12 months</option>
+          </select>
+        </div>
+      </div>
+
+      <fieldset class="pay-methods">
+        <legend>Payment method</legend>
+        <label class="radio"><input type="radio" name="payment" value="Visa">Visa</label>
+        <label class="radio"><input type="radio" name="payment" value="CliQ">Cliq</label>
+        <label class="radio"><input type="radio" name="payment" value="Cash">Cash</label>
+      </fieldset>
+
+      <!-- يظهر فقط لما كل البيانات تكتمل -->
+      <section class="summary" data-summary hidden aria-live="polite">
+        <h2>Membership summary</h2>
+        <dl>
+          <div><dt>Membership plan</dt><dd data-sum="plan"></dd></div>
+          <div><dt>Membership duration</dt><dd data-sum="duration"></dd></div>
+          <div><dt>Start date</dt><dd data-sum="start"></dd></div>
+          <div><dt>Payment method</dt><dd data-sum="payment"></dd></div>
+        </dl>
+        <div class="total-row">
+          <span class="total-label">Total price</span>
+          <span class="total" data-sum="total"></span>
+        </div>
+        <button type="submit" class="btn-wide">Confirm membership</button>
+      </section>
+
+      <div class="form-actions">
+        <a href="membership.html" class="btn-ghost">Cancel</a>
+      </div>
+    </form>
+  </main>
+
+  <!-- النافذة المنبثقة -->
+  <dialog class="modal" data-modal dir="ltr" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-icon" aria-hidden="true">✓</div>
+      <h2 id="modal-title"><bdi data-modal-name></bdi>! Welcome to FITZONE</h2>
+      <p>Your membership has been saved successfully!</p>
+      <p>See you soon — let’s grow stronger together!</p>
+      <button type="button" class="btn-wide" data-modal-close>Confirm</button>
+    </div>
+  </dialog>
+
+  <script src="javaS.js"></script>
+</body>
+</html>

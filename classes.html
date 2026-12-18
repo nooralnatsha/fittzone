@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit Zone — Classes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="membership.html"><span class="offer-tag">Special offer</span>Membership</a><a href="classes.html" class="active" aria-current="page">Classes</a><a href="booking.html">My booking</a></nav>
+    <a href="index.html" class="logo" aria-label="Fit Zone home"><img src="fitZoneLogo.png" alt="" class="logo-img"><div class="logo-text"><span class="fit">Fit</span><span>Zone</span></div></a>
+  </header>
+  <main>
+    <h1 class="page-title">Classes</h1>
+    <br>
+    
+    <section class  ="class-grid" aria-label="classes">
+      <article class="class-card" data-class-card> 
+        <img class="class-img" src="spinning.jpeg"alt="">
+        <h2 class="class-name">Spinning</h2>
+        <button type="button" class="btn-book" data-book data-class="Spinning">Book</button>
+      </article>
+
+      <article class="class-card" data-class-card> 
+        <img class="class-img" src="zomba.jpeg"alt="">
+        <h2 class="class-name">Zumba</h2>
+        <button type="button" class="btn-book" data-book data-class="Zumba">Book</button>
+      </article>
+
+      <article class="class-card" data-class-card> 
+        <img class="class-img" src="yuga.jpg"alt="">
+        <h2 class="class-name">Yoga</h2>
+        <button type="button" class="btn-book" data-book data-class="Yoga">Book</button>
+      </article>
+
+      <article class="class-card" data-class-card> 
+        <img class="class-img" src="boxing.jpeg"alt="">
+        <h2 class="class-name">Boxing</h2>
+        <button type="button" class="btn-book" data-book data-class="Boxing">Book</button>
+      </article>
+
+    <section class="book-panel" data-book-panel aria-live="polite" hidden>
+      <h2 data-book-title></h2>
+  <div class="book-steps"> 
+      <div class="book-step"> 
+        <h3>Choose your trainer</h3>
+        <div class="book-options" data-book-trainers></div>
+      </div>
+
+      <div class="book-step">
+        <h3>Choose a date</h3>
+        <input type="date" class="book-date" data-book-date>
+      </div>
+
+      <div class="book-step">
+        <h3>Choose a time</h3>
+        <div class="book-options" data-book-slots></div>
+      </div>
+  </div>
+  <div class="book-actions"> 
+    <br>
+      <button type="button" class="btn-confirm" data-book-confirm disabled>Book</button>
+      <span class="book-hint" data-book-status></span>
+  </div>
+    </section>
+  </main>
+  <script src="javaS.js"></script>
+</body>
+</html>
