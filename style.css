@@ -690,7 +690,10 @@ button.btn-sm { border: 0; cursor: pointer; }
 }
 
 /* ===== ENTER YOUR INFO — v2 ===== */
-.info-form { max-width: 760px; }
+.info-form { max-width: 760px;
+           margin: 24px auto 60px;
+          padding: 0 32px;
+           }
 
 .field-row.cols-3 { grid-template-columns: 1.4fr 1.3fr 0.7fr; }
 .field-row.cols-2 { grid-template-columns: 1fr 1fr; }
